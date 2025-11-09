@@ -1,0 +1,24 @@
+{
+  "name": "cypress-seubarriga-tests",
+  "version": "1.0.0",
+  "description": "Testes automatizados para plataforma Seu Barriga",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "keywords": [
+    "cypress",
+    "testes",
+    "automacao",
+    "e2e",
+    "seu-barriga"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.6.0"
+  }
+}
+
